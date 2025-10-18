@@ -81,10 +81,6 @@
 	path = third_party/vulkan_memory_allocator
 	url = https://chromium.googlesource.com/external/github.com/GPUOpen-LibrariesAndSDKs/VulkanMemoryAllocator
 	gclient-condition = dawn_standalone
-[submodule "third_party/angle"]
-	path = third_party/angle
-	url = https://chromium.googlesource.com/angle/angle
-	gclient-condition = dawn_standalone
 [submodule "third_party/swiftshader"]
 	path = third_party/swiftshader
 	url = https://swiftshader.googlesource.com/SwiftShader
